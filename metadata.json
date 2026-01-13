@@ -1,0 +1,5 @@
+{
+  "name": "Mockup - Dashboard Kho học liệu - Bảng điều khiển cho Hiệu trưởng",
+  "description": "Một ứng dụng dashboard toàn diện dành cho hiệu trưởng trường học để quản lý các hoạt động chính như học liệu, LMS, đăng bộ học sinh/giáo viên, và theo dõi điểm danh.",
+  "requestFramePermissions": []
+}
